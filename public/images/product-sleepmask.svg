@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F2F5F3"/>
+    </radialGradient>
+    <linearGradient id="silk" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E5D40"/>
+      <stop offset="45%" stop-color="#123D2A"/>
+      <stop offset="100%" stop-color="#0B271A"/>
+    </linearGradient>
+    <linearGradient id="pouch" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#DFECE4"/>
+      <stop offset="100%" stop-color="#C4DACD"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="15"/>
+    </filter>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <!-- Silk Pouch (Back Right) -->
+  <g transform="translate(335, 195) rotate(8)">
+    <ellipse cx="145" cy="315" rx="135" ry="22" fill="#123D2A" opacity="0.12" filter="url(#shadow)"/>
+    <rect x="18" y="45" width="254" height="260" rx="28" fill="url(#pouch)" stroke="#B7CEC0" stroke-width="2"/>
+    <path d="M18 88 L272 88" stroke="#168653" stroke-width="3" opacity="0.5"/>
+    <path d="M272 78 C306 72, 316 105, 286 116" stroke="#123D2A" stroke-width="5" stroke-linecap="round" fill="none"/>
+  </g>
+  <!-- Contoured Silk Sleep Mask (Foreground) -->
+  <ellipse cx="355" cy="595" rx="220" ry="28" fill="#123D2A" opacity="0.18" filter="url(#shadow)"/>
+  <!-- Elastic Silk Strap -->
+  <path d="M136 445 C92 430, 88 372, 166 364" stroke="#123D2A" stroke-width="18" stroke-linecap="round" fill="none"/>
+  <path d="M562 445 C606 430, 610 372, 532 364" stroke="#123D2A" stroke-width="18" stroke-linecap="round" fill="none"/>
+  <!-- Mask Body -->
+  <path d="M132 425 C132 356, 224 344, 294 366 C328 377, 372 377, 406 366 C476 344, 568 356, 568 425 C568 506, 488 558, 412 536 C380 526, 368 504, 350 504 C332 504, 320 526, 288 536 C212 558, 132 506, 132 425 Z" fill="url(#silk)"/>
+  <!-- Silk Sheen Highlight -->
+  <path d="M168 408 C196 376, 256 372, 304 388" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" opacity="0.16" fill="none"/>
+  <path d="M412 384 C458 370, 506 378, 532 406" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" opacity="0.12" fill="none"/>
+  <!-- Piped Edge Detail -->
+  <path d="M132 425 C132 356, 224 344, 294 366 C328 377, 372 377, 406 366 C476 344, 568 356, 568 425" stroke="#168653" stroke-width="4" opacity="0.6" fill="none"/>
+</svg>

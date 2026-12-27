@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F2F5F3"/>
+    </radialGradient>
+    <pattern id="waffle" width="24" height="24" patternUnits="userSpaceOnUse">
+      <rect width="24" height="24" fill="#D5E4DA"/>
+      <rect x="2" y="2" width="18" height="18" rx="4" fill="#C4D8CB" opacity="0.65"/>
+      <rect x="4" y="4" width="14" height="14" rx="3" fill="#E4EFE8" opacity="0.55"/>
+    </pattern>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="15"/>
+    </filter>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <ellipse cx="400" cy="645" rx="235" ry="26" fill="#123D2A" opacity="0.14" filter="url(#shadow)"/>
+  <!-- Bottom Folded Layer -->
+  <rect x="170" y="458" width="460" height="170" rx="28" fill="#BDD2C4" stroke="#AFC6B7" stroke-width="2"/>
+  <rect x="170" y="458" width="460" height="170" rx="28" fill="url(#waffle)" opacity="0.9"/>
+  <!-- Middle Folded Layer -->
+  <rect x="182" y="325" width="436" height="162" rx="28" fill="url(#waffle)" stroke="#B5CCBD" stroke-width="2"/>
+  <!-- Top Soft Layer -->
+  <rect x="195" y="198" width="410" height="154" rx="26" fill="url(#waffle)" stroke="#BED3C5" stroke-width="2"/>
+  <!-- Organic Ribbon Strap -->
+  <rect x="342" y="194" width="116" height="438" rx="10" fill="#123D2A" opacity="0.92"/>
+  <rect x="358" y="194" width="84" height="438" fill="#168653" opacity="0.22"/>
+  <!-- Soft Fringes -->
+  <g stroke="#B8CEBF" stroke-width="4" stroke-linecap="round">
+    <line x1="220" y1="628" x2="220" y2="652"/><line x1="242" y1="628" x2="242" y2="652"/>
+    <line x1="264" y1="628" x2="264" y2="652"/><line x1="286" y1="628" x2="286" y2="652"/>
+    <line x1="308" y1="628" x2="308" y2="652"/><line x1="492" y1="628" x2="492" y2="652"/>
+    <line x1="514" y1="628" x2="514" y2="652"/><line x1="536" y1="628" x2="536" y2="652"/>
+    <line x1="558" y1="628" x2="558" y2="652"/><line x1="580" y1="628" x2="580" y2="652"/>
+  </g>
+</svg>

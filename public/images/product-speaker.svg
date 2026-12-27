@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F2F5F3"/>
+    </radialGradient>
+    <linearGradient id="speakerMesh" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#114C31"/>
+      <stop offset="35%" stop-color="#1C7C50"/>
+      <stop offset="70%" stop-color="#168653"/>
+      <stop offset="100%" stop-color="#0E3D27"/>
+    </linearGradient>
+    <linearGradient id="topCap" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7F9F8"/>
+      <stop offset="100%" stop-color="#CCD4CF"/>
+    </linearGradient>
+    <pattern id="knit" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.4" fill="#0A2B1B" opacity="0.26"/>
+      <circle cx="9" cy="9" r="1.4" fill="#0A2B1B" opacity="0.26"/>
+    </pattern>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <ellipse cx="400" cy="645" rx="195" ry="34" fill="#123D2A" opacity="0.18" filter="url(#shadow)"/>
+  <!-- Speaker Cylinder -->
+  <path d="M225 256 L575 256 L575 588 C575 628, 225 628, 225 588 Z" fill="url(#speakerMesh)"/>
+  <path d="M225 256 L575 256 L575 588 C575 628, 225 628, 225 588 Z" fill="url(#knit)"/>
+  <!-- Brushed Aluminum Base Ring -->
+  <path d="M225 568 C225 604, 575 604, 575 568 L575 592 C575 630, 225 630, 225 592 Z" fill="#CBD3CE"/>
+  <!-- Top Precision Aluminum Dial -->
+  <ellipse cx="400" cy="256" rx="175" ry="44" fill="url(#topCap)" stroke="#B7C1BC" stroke-width="2"/>
+  <ellipse cx="400" cy="252" rx="110" ry="26" fill="#E8ECEA" stroke="#C5CEC9" stroke-width="1.5"/>
+  <!-- Tactile +, - and play dots -->
+  <circle cx="345" cy="252" r="4" fill="#123D2A"/>
+  <circle cx="400" cy="252" r="6" fill="#168653"/>
+  <circle cx="455" cy="252" r="4" fill="#123D2A"/>
+</svg>

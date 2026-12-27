@@ -1,26 +1,400 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+/* ─────────────────────────────────────────────────────────────
+   LIRAAH design system — Emerald
+   A precise, modern commerce system: deep emerald for identity,
+   bright emerald for energy, calm neutral surfaces for breathing
+   room. Emerald is the brand, not a nature cue.
+   ───────────────────────────────────────────────────────────── */
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system,
+    "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-display: var(--font-manrope), var(--font-inter), ui-sans-serif, system-ui,
+    -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+  --color-liraah-emerald: var(--liraah-emerald);
+  --color-liraah-emerald-deep: var(--liraah-emerald-deep);
+  --color-liraah-emerald-rich: var(--liraah-emerald-rich);
+  --color-liraah-emerald-bright: var(--liraah-emerald-bright);
+  --color-liraah-emerald-soft: var(--liraah-emerald-soft);
+  --color-liraah-primary: var(--liraah-primary);
+  --color-liraah-secondary: var(--liraah-secondary);
+  --color-liraah-accent: var(--liraah-accent);
+  --color-liraah-soft: var(--liraah-soft);
+  --color-liraah-surface: var(--liraah-surface);
+  --color-liraah-border: var(--liraah-border);
+  --color-liraah-muted: var(--liraah-muted);
+  --color-liraah-ink: var(--liraah-ink);
+
+  --radius-card: 1rem;
+  --radius-panel: 1.5rem;
+  --radius-tag: 999px;
+
+  --ease-out-expo: cubic-bezier(0.22, 1, 0.36, 1);
+
+  --animate-fade-in: fade-in 240ms var(--ease-out-expo) both;
+  --animate-slide-in: slide-in 320ms var(--ease-out-expo) both;
+  --animate-shelf-draw: shelf-draw 720ms var(--ease-out-expo) both;
+  --animate-float-slow: float-slow 7s ease-in-out infinite;
+  --animate-ambient: ambient 14s ease-in-out infinite alternate;
+
+  @keyframes shelf-draw {
+    from {
+      transform: scaleX(0);
+    }
+    to {
+      transform: scaleX(1);
+    }
+  }
+
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+
+  @keyframes slide-in {
+    from {
+      opacity: 0;
+      transform: translateY(-8px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes float-slow {
+    0%,
+    100% {
+      transform: translate3d(0, 0, 0);
+    }
+    50% {
+      transform: translate3d(0, -10px, 0);
+    }
+  }
+
+  @keyframes ambient {
+    0% {
+      transform: translate3d(0, 0, 0) scale(1);
+      opacity: 0.75;
+    }
+    100% {
+      transform: translate3d(3%, -2%, 0) scale(1.08);
+      opacity: 1;
+    }
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+:root {
+  --liraah-emerald: #047857;
+  --liraah-emerald-deep: #064e3b;
+  --liraah-emerald-rich: #065f46;
+  --liraah-emerald-bright: #10b981;
+  --liraah-emerald-soft: #d1fae5;
+  --liraah-emerald-tint: #ecfdf5;
+
+  --liraah-off-white: #ffffff;
+  --liraah-surface: #f8fafc;
+  --liraah-surface-2: #f1f5f9;
+  --liraah-ink: #111827;
+  --liraah-muted-color: #64748b;
+  --liraah-border-color: #e2e8f0;
+
+  --background: var(--liraah-surface);
+  --foreground: var(--liraah-ink);
+  --liraah-primary: var(--liraah-emerald);
+  --liraah-secondary: var(--liraah-emerald-bright);
+  --liraah-accent: var(--liraah-emerald-soft);
+  --liraah-soft: var(--liraah-emerald-tint);
+  --liraah-border: var(--liraah-border-color);
+  --liraah-border-strong: #cbd5e1;
+  --liraah-muted: var(--liraah-muted-color);
+  --liraah-muted-2: var(--liraah-muted-color);
+  --liraah-ink-soft: var(--liraah-emerald-rich);
+  --liraah-success-soft: var(--liraah-emerald-soft);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-size: 16px;
+    -webkit-text-size-adjust: 100%;
+    background-color: var(--background);
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--liraah-ink);
+    font-family: var(--font-sans);
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    line-height: 1.08;
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  ::selection {
+    background: var(--liraah-emerald-soft);
+    color: var(--liraah-emerald-deep);
+  }
+
+  img,
+  svg,
+  video {
+    display: block;
+    max-width: 100%;
+  }
+
+  a {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  :where(a, button, input, select, textarea) {
+    transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  [id] {
+    scroll-margin-top: 5.5rem;
+  }
+}
+
+/* Visible, high-contrast focus ring for keyboard users */
+@layer base {
+  :where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+    outline: 2px solid var(--liraah-emerald);
+    outline-offset: 3px;
+    border-radius: inherit;
+  }
+
+  :where(a, button, input, select, textarea, summary, [tabindex]):focus:not(:focus-visible) {
+    outline: none;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.001ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.001ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+/* Scrollbars: subtle, on-palette */
+@layer base {
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: var(--liraah-surface-2);
+    border-radius: 9999px;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #a7f3d0;
+    border: 2px solid var(--liraah-surface-2);
+    border-radius: 9999px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--liraah-emerald);
+  }
+
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #a7f3d0 var(--liraah-surface-2);
+  }
+}
+
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.reading-prose {
+  max-width: 68ch;
+}
+
+@utility bg-emerald-gradient {
+  background-image: linear-gradient(
+    135deg,
+    var(--liraah-emerald-deep) 0%,
+    var(--liraah-emerald) 58%,
+    var(--liraah-emerald-bright) 100%
+  );
+}
+
+@layer utilities {
+  .font-display {
+    font-family: var(--font-display);
+  }
+
+  /* Brand gradients */
+  .bg-emerald-gradient-soft {
+    background-image: linear-gradient(
+      140deg,
+      #ecfdf5 0%,
+      #ffffff 48%,
+      #f1f5f9 100%
+    );
+  }
+
+  .bg-emerald-radial {
+    background-image: radial-gradient(
+      120% 90% at 85% 10%,
+      rgba(16, 185, 129, 0.16) 0%,
+      rgba(209, 250, 229, 0.35) 34%,
+      rgba(248, 250, 252, 0) 68%
+    );
+  }
+
+  .text-emerald-gradient {
+    background-image: linear-gradient(
+      115deg,
+      #064e3b 0%,
+      #047857 52%,
+      #059669 100%
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .ring-emerald-glow {
+    box-shadow:
+      0 24px 60px -28px rgba(4, 120, 87, 0.45),
+      0 8px 24px -16px rgba(6, 78, 59, 0.28);
+  }
+
+  .glass-nav {
+    background-color: rgba(255, 255, 255, 0.72);
+    -webkit-backdrop-filter: saturate(180%) blur(18px);
+    backdrop-filter: saturate(180%) blur(18px);
+  }
+
+  .glass-panel {
+    background-color: rgba(255, 255, 255, 0.72);
+    -webkit-backdrop-filter: saturate(160%) blur(16px);
+    backdrop-filter: saturate(160%) blur(16px);
+  }
+
+  /* Structural emerald rule — replaces the earlier shelf device */
+  .shelf-edge {
+    background-image: linear-gradient(
+      90deg,
+      var(--liraah-emerald) 0%,
+      var(--liraah-emerald-bright) 60%,
+      rgba(16, 185, 129, 0) 100%
+    );
+    height: 2px;
+  }
+
+  .shelf-edge-soft {
+    background-color: rgba(4, 120, 87, 0.18);
+    height: 1px;
+  }
+
+  .price-tag {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 0.5rem;
+  }
+
+  .liraah-surface-gradient {
+    background-color: var(--liraah-surface);
+    background-image: linear-gradient(
+      140deg,
+      rgba(236, 253, 245, 0.9) 0%,
+      #ffffff 46%,
+      #f1f5f9 100%
+    );
+  }
+
+  .liraah-card-gradient {
+    background-color: var(--liraah-off-white);
+    background-image: linear-gradient(160deg, #ffffff 0%, #f8fafc 100%);
+  }
+
+  .liraah-primary-gradient {
+    background-image: linear-gradient(
+      135deg,
+      var(--liraah-emerald-deep) 0%,
+      var(--liraah-emerald) 60%,
+      #059669 100%
+    );
+  }
+
+  .liraah-primary-gradient:hover {
+    background-image: linear-gradient(
+      135deg,
+      #053b2d 0%,
+      #065f46 55%,
+      #047857 100%
+    );
+  }
+
+  .liraah-sage-gradient {
+    background-image: linear-gradient(135deg, #ecfdf5 0%, #d1fae5 100%);
+  }
+
+  .liraah-accent-gradient {
+    background-image: linear-gradient(135deg, #d1fae5 0%, #ecfdf5 100%);
+  }
+
+  .mask-fade-x {
+    -webkit-mask-image: linear-gradient(
+      90deg,
+      transparent 0%,
+      #000 6%,
+      #000 94%,
+      transparent 100%
+    );
+    mask-image: linear-gradient(
+      90deg,
+      transparent 0%,
+      #000 6%,
+      #000 94%,
+      transparent 100%
+    );
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
 }

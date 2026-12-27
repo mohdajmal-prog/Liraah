@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F2F5F3"/>
+    </radialGradient>
+    <linearGradient id="aluRim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#B0B8B3"/>
+      <stop offset="35%" stop-color="#F1F4F2"/>
+      <stop offset="70%" stop-color="#C8D0CB"/>
+      <stop offset="100%" stop-color="#929C96"/>
+    </linearGradient>
+    <linearGradient id="fabricTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#195239"/>
+      <stop offset="60%" stop-color="#123D2A"/>
+      <stop offset="100%" stop-color="#0B271A"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <!-- Braided Forest USB-C Cable -->
+  <path d="M545 450 C635 470, 680 540, 660 635 C648 688, 595 720, 520 725" stroke="#123D2A" stroke-width="11" stroke-linecap="round" fill="none"/>
+  <rect x="498" y="715" width="38" height="20" rx="5" fill="#C4CCC7"/>
+  <!-- Shadow -->
+  <ellipse cx="400" cy="495" rx="225" ry="90" fill="#123D2A" opacity="0.18" filter="url(#shadow)"/>
+  <!-- Aluminum Base Bevel -->
+  <ellipse cx="400" cy="442" rx="222" ry="98" fill="url(#aluRim)" stroke="#B5BEB9" stroke-width="2"/>
+  <ellipse cx="400" cy="420" rx="222" ry="98" fill="#E3E8E5"/>
+  <!-- Woven Textile Surface -->
+  <ellipse cx="400" cy="414" rx="206" ry="88" fill="url(#fabricTop)"/>
+  <!-- Subtle Qi2 Alignment Ring -->
+  <ellipse cx="400" cy="414" rx="64" ry="27" stroke="#168653" stroke-width="3" opacity="0.75"/>
+  <circle cx="400" cy="414" r="6" fill="#E8F3EC" opacity="0.7"/>
+</svg>

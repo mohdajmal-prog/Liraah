@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F2F5F3"/>
+    </radialGradient>
+    <linearGradient id="ceramic" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E5E9E6"/>
+      <stop offset="38%" stop-color="#FFFFFF"/>
+      <stop offset="75%" stop-color="#F2F4F2"/>
+      <stop offset="100%" stop-color="#D4DCD7"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="15"/>
+    </filter>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <ellipse cx="400" cy="658" rx="185" ry="26" fill="#123D2A" opacity="0.15" filter="url(#shadow)"/>
+  <!-- Mist -->
+  <path d="M400 220 C382 175, 422 145, 400 96" stroke="#168653" stroke-width="5" stroke-linecap="round" opacity="0.22" fill="none"/>
+  <path d="M424 226 C444 185, 408 160, 428 118" stroke="#168653" stroke-width="4" stroke-linecap="round" opacity="0.15" fill="none"/>
+  <!-- Ceramic Body -->
+  <path d="M340 245 L460 245 C516 324, 544 432, 540 598 C538 634 510 656 474 656 L326 656 C290 656 262 634 260 598 C256 432, 284 324, 340 245 Z" fill="url(#ceramic)" stroke="#DCE2DE" stroke-width="2"/>
+  <ellipse cx="400" cy="245" rx="60" ry="12" fill="#D7E0DA"/>
+  <ellipse cx="400" cy="245" rx="24" ry="5" fill="#123D2A" opacity="0.5"/>
+  <!-- Ambient warm LED slit -->
+  <rect x="292" y="612" width="216" height="5" rx="2.5" fill="#168653" opacity="0.38"/>
+  <!-- Botanical Eucalyptus Accent -->
+  <g transform="translate(155, 560) rotate(-14)">
+    <path d="M0 54 Q65 36 125 14" stroke="#123D2A" stroke-width="4" stroke-linecap="round" fill="none"/>
+    <ellipse cx="42" cy="36" rx="22" ry="13" transform="rotate(-24 42 36)" fill="#168653" opacity="0.9"/>
+    <ellipse cx="82" cy="22" rx="20" ry="12" transform="rotate(-18 82 22)" fill="#123D2A" opacity="0.9"/>
+    <ellipse cx="114" cy="14" rx="15" ry="9" transform="rotate(-10 114 14)" fill="#168653" opacity="0.8"/>
+  </g>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F2F5F3"/>
+    </radialGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#DDE9E2" stop-opacity="0.72"/>
+      <stop offset="28%" stop-color="#FFFFFF" stop-opacity="0.88"/>
+      <stop offset="72%" stop-color="#EBF3EE" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#C8DDD0" stop-opacity="0.75"/>
+    </linearGradient>
+    <linearGradient id="sageBase" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#A8C8B4"/>
+      <stop offset="50%" stop-color="#D4E8DC"/>
+      <stop offset="100%" stop-color="#9BBFA9"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="15"/>
+    </filter>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <ellipse cx="400" cy="672" rx="145" ry="22" fill="#123D2A" opacity="0.14" filter="url(#shadow)"/>
+  <!-- Carafe Body -->
+  <path d="M342 238 L458 238 L466 284 C512 340, 524 446, 514 624 C512 652 488 670 460 670 L340 670 C312 670 288 652 286 624 C276 446, 288 340, 334 284 Z" fill="url(#glass)" stroke="#B7CEC0" stroke-width="2.5"/>
+  <!-- Sage tinted glass base -->
+  <path d="M289 600 L511 600 L514 624 C512 652 488 670 460 670 L340 670 C312 670 288 652 286 624 Z" fill="url(#sageBase)" opacity="0.85"/>
+  <!-- Water reflection line -->
+  <ellipse cx="400" cy="435" rx="108" ry="12" fill="#E8F3EC" opacity="0.7" stroke="#B7CEC0" stroke-width="1"/>
+  <!-- Nesting Tumbler Lid -->
+  <path d="M332 142 C332 128, 468 128, 468 142 L456 266 C456 276, 344 276, 344 266 Z" fill="url(#glass)" stroke="#A7C4B3" stroke-width="2.5"/>
+  <ellipse cx="400" cy="142" rx="68" ry="9" fill="#E8F3EC" stroke="#A7C4B3" stroke-width="2"/>
+  <!-- Highlight streak -->
+  <rect x="318" y="325" width="16" height="270" rx="8" fill="#FFFFFF" opacity="0.65"/>
+</svg>

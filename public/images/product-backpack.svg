@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F2F5F3"/>
+    </radialGradient>
+    <linearGradient id="packBody" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#194E36"/>
+      <stop offset="55%" stop-color="#123D2A"/>
+      <stop offset="100%" stop-color="#0B271A"/>
+    </linearGradient>
+    <linearGradient id="frontPocket" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#164731"/>
+      <stop offset="100%" stop-color="#0E3020"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="15"/>
+    </filter>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <ellipse cx="400" cy="672" rx="185" ry="24" fill="#123D2A" opacity="0.18" filter="url(#shadow)"/>
+  <!-- Top carry handle -->
+  <path d="M352 178 C352 132, 448 132, 448 178" stroke="#0E2E1F" stroke-width="20" stroke-linecap="round" fill="none"/>
+  <!-- Main Pack Silhouette -->
+  <rect x="220" y="176" width="360" height="482" rx="68" fill="url(#packBody)"/>
+  <!-- Subtle top seam -->
+  <path d="M242 292 Q400 264 558 292" stroke="#168653" stroke-width="3" opacity="0.5" fill="none"/>
+  <!-- Architectural Front Pocket -->
+  <rect x="248" y="346" width="304" height="270" rx="40" fill="url(#frontPocket)" stroke="#1E5D40" stroke-width="2"/>
+  <!-- Sealed Matte Zipper -->
+  <rect x="266" y="378" width="268" height="8" rx="4" fill="#091C13"/>
+  <rect x="386" y="372" width="28" height="20" rx="5" fill="#C4CDC8"/>
+  <!-- Subtle LIRAAH minimal tab -->
+  <rect x="366" y="556" width="68" height="12" rx="6" fill="#168653" opacity="0.7"/>
+</svg>

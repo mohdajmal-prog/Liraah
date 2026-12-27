@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F2F5F3"/>
+    </radialGradient>
+    <linearGradient id="canvas" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF8F2"/>
+      <stop offset="55%" stop-color="#EDE8DA"/>
+      <stop offset="100%" stop-color="#DAD2C0"/>
+    </linearGradient>
+    <linearGradient id="leather" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0D2E1F"/>
+      <stop offset="50%" stop-color="#174D35"/>
+      <stop offset="100%" stop-color="#0D2E1F"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="15"/>
+    </filter>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <ellipse cx="400" cy="672" rx="215" ry="26" fill="#123D2A" opacity="0.16" filter="url(#shadow)"/>
+  <!-- Handles -->
+  <path d="M300 250 C300 108, 500 108, 500 250" stroke="#123D2A" stroke-width="20" stroke-linecap="round" fill="none"/>
+  <path d="M326 250 C326 132, 474 132, 474 250" stroke="#168653" stroke-width="11" stroke-linecap="round" fill="none" opacity="0.45"/>
+  <!-- Tote Body -->
+  <path d="M210 242 L590 242 L622 618 C625 650 600 672 568 672 L232 672 C200 672 175 650 178 618 Z" fill="url(#canvas)" stroke="#D4CCB8" stroke-width="2"/>
+  <!-- Forest Green Base -->
+  <path d="M185 538 L615 538 L622 618 C625 650 600 672 568 672 L232 672 C200 672 175 650 178 618 Z" fill="url(#leather)"/>
+  <!-- Stitch details & brass snap -->
+  <line x1="210" y1="272" x2="590" y2="272" stroke="#CBC2AD" stroke-width="2" stroke-dasharray="6 6"/>
+  <rect x="368" y="308" width="64" height="14" rx="7" fill="#123D2A"/>
+  <line x1="292" y1="242" x2="292" y2="538" stroke="#D8D0BD" stroke-width="2" opacity="0.6"/>
+  <line x1="508" y1="242" x2="508" y2="538" stroke="#D8D0BD" stroke-width="2" opacity="0.6"/>
+</svg>

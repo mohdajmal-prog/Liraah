@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F2F5F3"/>
+    </radialGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#B9C1BC"/>
+      <stop offset="38%" stop-color="#F4F6F5"/>
+      <stop offset="72%" stop-color="#CDD4D0"/>
+      <stop offset="100%" stop-color="#9CA5A0"/>
+    </linearGradient>
+    <linearGradient id="shade" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F1F4F2"/>
+      <stop offset="55%" stop-color="#D4DBD7"/>
+      <stop offset="100%" stop-color="#AEB8B2"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="15%" r="85%">
+      <stop offset="0%" stop-color="#FFF9E3" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#FFF5D6" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#FFF5D6" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="15"/>
+    </filter>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <ellipse cx="400" cy="672" rx="185" ry="26" fill="#123D2A" opacity="0.16" filter="url(#shadow)"/>
+  <!-- Light cone -->
+  <polygon points="246,272 470,272 560,654 160,654" fill="url(#glow)"/>
+  <!-- Base -->
+  <rect x="242" y="636" width="316" height="36" rx="18" fill="url(#metal)" stroke="#C6CECA"/>
+  <rect x="280" y="624" width="240" height="14" rx="7" fill="#123D2A"/>
+  <!-- Touch dimmer dot -->
+  <circle cx="330" cy="654" r="5" fill="#168653"/>
+  <!-- Articulated Stem -->
+  <path d="M474 624 L474 260 C474 185 432 162 372 162 L352 162" stroke="url(#metal)" stroke-width="22" stroke-linecap="round" fill="none"/>
+  <!-- Shade Dome -->
+  <path d="M222 272 C222 178, 494 178, 494 272 Z" fill="url(#shade)" stroke="#C2CAC5" stroke-width="1.5"/>
+  <ellipse cx="358" cy="272" rx="136" ry="15" fill="#FFF8E2" stroke="#D2D8D4"/>
+</svg>
